@@ -2,7 +2,8 @@
   "type": "module",
   "scripts": {
     "dev": "gulp dev",
-    "build": "gulp build"
+    "build": "gulp build",
+    "lesson": "node scripts/lesson.js"
   },
   "devDependencies": {
     "browser-sync": "^3.0.4",
