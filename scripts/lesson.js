@@ -4,7 +4,7 @@ import path from 'node:path';
 
 const SECTION_RE = /^(\d+)-(.+\.html)$/;
 const INCLUDE_RE = /^([ \t]*)@@include\(\s*(['"])(?:\.\/)?([^'"]+)\2\s*\)(.*)$/;
-
+//test
 function printHelp() {
   console.log(`Usage:
   node scripts/lesson.js add <lesson> <name> [--at <pos>] [--title "<heading>"] [--dry-run]
