@@ -478,6 +478,11 @@ header p {
     font-size: 3rem;
 }
 
+.emoji-svg {
+    height: 4rem;
+}
+
+
 .french-word {
     font-size: 1.5rem;
     font-weight: 600;
