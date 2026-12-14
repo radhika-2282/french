@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Two parallel long green beans">
+  <!-- Top-left green bean -->
+  <g id="top-bean">
+    <!-- Curved stem -->
+    <path d="M 432 76 C 446 70, 472 56, 472 24" fill="none" stroke="#53681B" stroke-width="15" stroke-linecap="round" />
+    <!-- Calyx / stem cap -->
+    <path d="M 424 72 L 434 62 L 452 80 L 442 90 Z" fill="#465816" />
+    
+    <!-- Main pod body -->
+    <path d="M 436 86 
+             C 424 70, 405 68, 384 82 
+             C 278 156, 152 270, 62 384 
+             C 40 412, 36 436, 36 462 
+             C 32 472, 26 482, 24 488 
+             C 34 484, 46 476, 56 474 
+             C 76 474, 90 462, 106 436 
+             C 186 306, 314 182, 436 86 Z" 
+          fill="#6FA32E" />
+    
+    <!-- Bottom-right shadow edge on top bean -->
+    <path d="M 436 86 
+             C 314 182, 186 306, 106 436 
+             C 90 462, 76 474, 56 474 
+             C 46 476, 34 484, 24 488 
+             C 38 476, 56 466, 74 452 
+             C 158 326, 294 196, 430 82 Z" 
+          fill="#5C8D22" />
+          
+    <!-- Subtle inner tip accent -->
+    <path d="M 52 436 C 68 416, 86 410, 96 424 C 84 448, 68 462, 50 462 C 46 452, 48 444, 52 436 Z" fill="#5C8D22" opacity="0.6" />
+  </g>
+
+  <!-- Bottom-right green bean -->
+  <g id="bottom-bean">
+    <!-- Curved stem -->
+    <path d="M 458 124 C 474 114, 474 92, 492 88" fill="none" stroke="#53681B" stroke-width="15" stroke-linecap="round" />
+    <!-- Calyx / stem cap -->
+    <path d="M 452 120 L 462 110 L 478 126 L 468 136 Z" fill="#465816" />
+
+    <!-- Main pod body -->
+    <path d="M 464 132 
+             C 454 118, 442 120, 428 132 
+             C 322 224, 212 332, 134 432 
+             C 118 452, 114 472, 112 488 
+             C 138 488, 160 478, 184 452 
+             C 276 350, 376 238, 464 132 Z" 
+          fill="#6FA32E" />
+
+    <!-- Bottom-right shadow edge on bottom bean -->
+    <path d="M 464 132 
+             C 376 238, 276 350, 184 452 
+             C 160 478, 138 488, 112 488 
+             C 130 474, 152 460, 172 438 
+             C 262 338, 364 226, 458 126 Z" 
+          fill="#5C8D22" />
+
+    <!-- Subtle inner tip accent -->
+    <path d="M 126 458 C 142 444, 162 444, 170 456 C 154 474, 136 482, 118 482 C 120 472, 122 464, 126 458 Z" fill="#5C8D22" opacity="0.6" />
+  </g>
+</svg>
