@@ -4,7 +4,7 @@ import sys
 from pathlib import Path
 from gtts import gTTS
 
-# Configuration d
+# Configuration
 src_folder = Path("./dist/")
 voices_folder = Path("./assets/voices")
 
