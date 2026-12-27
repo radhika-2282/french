@@ -5,8 +5,8 @@ from pathlib import Path
 from gtts import gTTS
 
 # Configuration
-src_folder = Path("./dist/")
-voices_folder = Path("./assets/voices")
+src_folder = Path("./src/pages/")
+voices_folder = Path("./public/voices")
 
 # Create audio output directory if it doesn't exist
 voices_folder.mkdir(parents=True, exist_ok=True)

@@ -1,0 +1,705 @@
+---
+
+import Layout from "../layouts/Layout.astro";
+---
+  <Layout 
+    title="Lesson 6: Le Miam-Miam - Learn French with Fun!"
+    description="Learn French colors, fruits, and vegetables. Master the use of C'est and Ce sont. Lesson 6 for 4th graders."
+    speak="Lesson 6 - Le Miam-Miam"
+  >
+
+
+    <header>
+        <div class="header-content">
+            <h1>Lesson 6: Le Miam-Miam</h1>
+            <p>Colors and Delicious Food</p>
+        </div>
+    </header>
+
+    <nav class="side-toolbar">
+        <a href="./index.html" class="nav-btn" title="Home">🏠 <span>Home</span></a>
+        <a href="./lesson5.html" class="nav-btn" title="Previous Lesson">⬅️ <span>Prev</span></a>
+        <a href="./lesson7.html" class="nav-btn" title="Next Lesson">➡️ <span>Next</span></a>
+    </nav>
+
+    <main class="lesson-page">
+        <section class="lesson-intro">
+            <div class="goals-box">
+                <h3>🎯 Learning Goals</h3>
+                <ul>
+                    <li>Identify colors of the rainbow</li>
+                    <li>Name common fruits and vegetables</li>
+                    <li>Describe food using adjectives</li>
+                    <li>Learn C'est vs. Ce sont</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Colors Section -->
+        <section class="content-section">
+            <h2>🌈 Les Couleurs (Colors)</h2>
+            <div class="grid min-200">
+                <div class="center-card" onclick="speak('Rouge')" style="border-bottom: 5px solid #ff4d4d;">
+                    <div class="emoji">🔴</div>
+                    <h3>Rouge</h3>
+                    <p class="font-semibold red">Red</p>
+                </div>
+                <div class="center-card" onclick="speak('Bleu')" style="border-bottom: 5px solid #4d94ff;">
+                    <div class="emoji">🔵</div>
+                    <h3>Bleu</h3>
+                    <p class="font-semibold red">Blue</p>
+                </div>
+                <div class="center-card" onclick="speak('Jaune')" style="border-bottom: 5px solid #ffff4d;">
+                    <div class="emoji">🟡</div>
+                    <h3>Jaune</h3>
+                    <p class="font-semibold red">Yellow</p>
+                </div>
+                <div class="center-card" onclick="speak('Vert')" style="border-bottom: 5px solid #4dff4d;">
+                    <div class="emoji">🟢</div>
+                    <h3>Vert</h3>
+                    <p class="font-semibold red">Green</p>
+                </div>
+                <div class="center-card" onclick="speak('Orange')" style="border-bottom: 5px solid #ff944d;">
+                    <div class="emoji">🟠</div>
+                    <h3>Orange</h3>
+                    <p class="font-semibold red">Orange</p>
+                </div>
+                <div class="center-card" onclick="speak('Violet')" style="border-bottom: 5px solid #944dff;">
+                    <div class="emoji">🟣</div>
+                    <h3>Violet</h3>
+                    <p class="font-semibold red">Purple</p>
+                </div>
+                <div class="center-card" onclick="speak('Blanc')" style="border-bottom: 5px solid #ffffff;">
+                    <div class="emoji">⚪</div>
+                    <h3>Blanc</h3>
+                    <p class="font-semibold red">White</p>
+                </div>
+                <div class="center-card" onclick="speak('Noir')" style="border-bottom: 5px solid #000000;">
+                    <div class="emoji">⚫</div>
+                    <h3>Noir</h3>
+                    <p class="font-semibold red">Black</p>
+                </div>
+                <div class="center-card" onclick="speak('Rose')" style="border-bottom: 5px solid #e40cc7;">
+                    <div class="emoji"><img style="height: 4rem;" src="icons/pink-circle.svg" alt="pink-circle" height="4rem"></div>
+                    <h3>Rose</h3>
+                    <p class="font-semibold red">Pink</p>
+                </div>
+                <div class="center-card" onclick="speak('Gris')" style="border-bottom: 5px solid #616161">
+                    <div class="emoji"><img style="height: 4rem;" src="icons/grey-circle.svg" alt="grey-circle" height="4rem"></div>
+                    <h3>Gris</h3>
+                    <p class="font-semibold red">Grey</p>
+                </div>
+                <div class="center-card" onclick="speak('Marron')" style="border-bottom: 5px solid #b76d54">
+                    <div class="emoji"><img style="height: 4rem;" src="icons/brown-circle.svg" alt="brown-circle" height="4rem"></div>
+                    <h3>Marron</h3>
+                    <p class="font-semibold red">Brown</p>
+                </div>
+            </div>
+        </section>
+
+      <!-- colors Song -->
+      <section class="content-section" style="text-align: center">
+        <h2>🎵 Les Couleurs (Chanson)</h2>
+        <div
+          class="video-wrapper"
+          style="
+            position: relative;
+            max-width: 300px;
+            padding-bottom: 300px;
+            height: 0;
+            overflow: hidden;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            margin: 1rem auto;
+          ">
+          <iframe
+            src="https://www.youtube.com/embed/m50U33brThk"
+            referrerpolicy="strict-origin-when-cross-origin"
+            title="Greetings Song"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen
+            style="position: absolute; top: 0; left: 0; width: 100%; height: 100%"></iframe>
+        </div>
+        <p style="margin-top: 1rem; color: #555">Learn the colours with this song!</p>
+      </section>
+
+        <!-- Fruits  Section -->
+        <section class="content-section">
+            <h2>🍎 Fruits </h2>
+            <div class="grid min-200">
+                <div class="center-card" onclick="speak('L\'abricot')">
+                    <div class="emoji">
+                        <img class="emoji-svg" src="icons/apricot.svg" alt="apricot">
+                    </div>
+                    <h3>L'abricot</h3>
+                    <p class="font-semibold red">Apricot</p>
+                </div>
+                <div class="center-card" onclick="speak('La mûre')">
+                    <div class="emoji">
+                        <img class="emoji-svg" src="icons/blackberry.svg" alt="blackberry">
+                    </div>
+                    <h3>La mûre</h3>
+                    <p class="font-semibold red">Blackberry</p>
+                </div>
+                <div class="center-card" onclick="speak('La myrtille')">
+                    <div class="emoji">🫐</div>
+                    <h3>La myrtille</h3>
+                    <p class="font-semibold red">Blueberry</p>
+                </div>
+                <div class="center-card" onclick="speak('La cerise')">
+                    <div class="emoji">🍒</div>
+                    <h3>La cerise</h3>
+                    <p class="font-semibold red">Cherry</p>
+                </div>
+                <div class="center-card" onclick="speak('La figue')">
+                    <div class="emoji">
+                        <img class="emoji-svg" src="icons/fig.svg" alt="fig">
+                    </div>
+                    <h3>La figue</h3>
+                    <p class="font-semibold red">Fig</p>
+                </div>
+                <div class="center-card" onclick="speak('Le kiwi')">
+                    <div class="emoji">🥝</div>
+                    <h3>Le kiwi</h3>
+                    <p class="font-semibold red">Kiwi</p>
+                </div>
+                <div class="center-card" onclick="speak('Le citron')">
+                    <div class="emoji">🍋</div>
+                    <h3>Le citron</h3>
+                    <p class="font-semibold red">Lemon</p>
+                </div>
+                <div class="center-card" onclick="speak('La mangue')">
+                    <div class="emoji">🥭</div>
+                    <h3>La mangue</h3>
+                    <p class="font-semibold red">Mango</p>
+                </div>
+                <div class="center-card" onclick="speak('Le melon')">
+                    <div class="emoji">🍈</div>
+                    <h3>Le melon</h3>
+                    <p class="font-semibold red">Melon</p>
+                </div>
+                <div class="center-card" onclick="speak('L\'orange')">
+                    <div class="emoji">🍊</div>
+                    <h3>L'orange</h3>
+                    <p class="font-semibold red">Orange</p>
+                </div>
+                <div class="center-card" onclick="speak('La pêche')">
+                    <div class="emoji">🍑</div>
+                    <h3>La pêche</h3>
+                    <p class="font-semibold red">Peach</p>
+                </div>
+                <div class="center-card" onclick="speak('La poire')">
+                    <div class="emoji">🍐</div>
+                    <h3>La poire</h3>
+                    <p class="font-semibold red">Pear</p>
+                </div>
+                <div class="center-card" onclick="speak('L\'ananas')">
+                    <div class="emoji">🍍</div>
+                    <h3>L'ananas</h3>
+                    <p class="font-semibold red">Pineapple</p>
+                </div>
+                <div class="center-card" onclick="speak('La prune')">
+                    <div class="emoji">
+                        <img class="emoji-svg" src="icons/plum.svg" alt="plum">
+                    </div>
+                    <h3>La prune</h3>
+                    <p class="font-semibold red">Plum</p>
+                </div>
+                <div class="center-card" onclick="speak('La framboise')">
+                    <div class="emoji">
+                        <img class="emoji-svg" src="icons/raspberry.svg" alt="raspberry">
+                    </div>
+                    <h3>La framboise</h3>
+                    <p class="font-semibold red">Raspberry</p>
+                </div>
+                <div class="center-card" onclick="speak('La pastèque')">
+                    <div class="emoji">🍉</div>
+                    <h3>La pastèque</h3>
+                    <p class="font-semibold red">Watermelon</p>
+                </div>
+
+
+                <div class="center-card" onclick="speak('La pomme')">
+                    <div class="emoji">🍎</div>
+                    <h3>La pomme</h3>
+                    <p class="font-semibold red">The apple</p>
+                </div>
+                <div class="center-card" onclick="speak('La banane')">
+                    <div class="emoji">🍌</div>
+                    <h3>La banane</h3>
+                    <p class="font-semibold red">The banana</p>
+                </div>
+                
+                
+                <div class="center-card" onclick="speak('Le raisin')">
+                    <div class="emoji">🍇</div>
+                    <h3>Le raisin</h3>
+                    <p class="font-semibold red">The grapes</p>
+                </div>
+                <div class="center-card" onclick="speak('La fraise')">
+                    <div class="emoji">🍓</div>
+                    <h3>La fraise</h3>
+                    <p class="font-semibold red">The strawberry</p>
+                </div>
+            </div>
+        </section>
+<!-- Veggies Section -->
+        <section class="content-section">
+            <h2>🍎 Veggies </h2>
+            <div class="grid min-200">
+                <div class="center-card" onclick="speak('La carotte')">
+                    <div class="emoji">🥕</div>
+                    <h3>La carotte</h3>
+                    <p class="font-semibold red">The carrot</p>
+                </div>
+                <div class="center-card" onclick="speak('La tomate')">
+                    <div class="emoji">🍅</div>
+                    <h3>La tomate</h3>
+                    <p class="font-semibold red">The tomato</p>
+                </div>
+                <div class="center-card" onclick="speak('L\'avocat')">
+                    <div class="emoji">🥑</div>
+                    <h3>L'avocat</h3>
+                    <p class="font-semibold red">Avocado</p>
+                </div>
+                <div class="center-card" onclick="speak('Un poivron')">
+                    <div class="emoji">🫑</div>
+                    <h3>Un poivron</h3>
+                    <p class="font-semibold red">Bell Pepper</p>
+                </div>
+                <div class="center-card" onclick="speak('Le brocoli')">
+                    <div class="emoji">🥦</div>
+                    <h3>Le brocoli</h3>
+                    <p class="font-semibold red">Broccoli</p>
+                </div>
+                <div class="center-card" onclick="speak('Le chou')">
+                    <div class="emoji">
+                        <img class="emoji-svg" src="icons/cabbage.svg" alt="cabbage">
+                    </div>
+                    <h3>Le chou</h3>
+                    <p class="font-semibold red">Cabbage</p>
+                </div>
+                <div class="center-card" onclick="speak('Le chou-fleur')">
+                    <div class="emoji">
+                        <img class="emoji-svg" src="icons/cauliflower.svg" alt="cauliflower">
+                    </div>
+                    <h3>Le chou-fleur</h3>
+                    <p class="font-semibold red">Cauliflower</p>
+                </div>
+                <div class="center-card" onclick="speak('Le céleri')">
+                    <div class="emoji">
+                        <img class="emoji-svg" src="icons/celery.svg" alt="celery">
+                    </div>
+                    <h3>Le céleri</h3>
+                    <p class="font-semibold red">Celery</p>
+                </div>
+                <div class="center-card" onclick="speak('Le piment')">
+                    <div class="emoji">🌶️</div>
+                    <h3>Le piment</h3>
+                    <p class="font-semibold red">Chili Pepper</p>
+                </div>
+                <div class="center-card" onclick="speak('Le concombre')">
+                    <div class="emoji">🥒</div>
+                    <h3>Le concombre</h3>
+                    <p class="font-semibold red">Cucumber</p>
+                </div>
+                <div class="center-card" onclick="speak('L\'aubergine')">
+                    <div class="emoji">🍆</div>
+                    <h3>L'aubergine</h3>
+                    <p class="font-semibold red">Eggplant (Aubergine)</p>
+                </div>
+                <div class="center-card" onclick="speak('L\'ail')">
+                    <div class="emoji">🧄</div>
+                    <h3>L'ail</h3>
+                    <p class="font-semibold red">Garlic</p>
+                </div>
+                
+                <div class="center-card" onclick="speak('La salade, la laitue')">
+                    <div class="emoji">🥬</div>
+                    <h3>La salade / la laitue</h3>
+                    <p class="font-semibold red">Lettuce</p>
+                </div>
+                <div class="center-card" onclick="speak('Le champignon')">
+                    <div class="emoji">🍄</div>
+                    <h3>Le champignon</h3>
+                    <p class="font-semibold red">Mushroom</p>
+                </div>
+                <div class="center-card" onclick="speak('L\'oignon')">
+                    <div class="emoji">🧅</div>
+                    <h3>L'oignon</h3>
+                    <p class="font-semibold red">Onion</p>
+                </div>
+                <div class="center-card" onclick="speak('Le petit pois')">
+                    <div class="emoji">🫛</div>
+                    <h3>Le petit pois</h3>
+                    <p class="font-semibold red">Pea</p>
+                </div>
+                <div class="center-card" onclick="speak('Le radis')">
+                    <div class="emoji">
+                        <img class="emoji-svg" src="icons/radish-daikon.svg" alt="radish">
+                    </div>
+                    <h3>Le radis</h3>
+                    <p class="font-semibold red">Radish</p>
+                </div>
+                <div class="center-card" onclick="speak('Les épinards')">
+                    <div class="emoji">
+                        <img class="emoji-svg" src="icons/spinach.svg" alt="spinach">
+                    </div>
+                    <h3>Les épinards</h3>
+                    <p class="font-semibold red">Spinach</p>
+                </div>
+                <div class="center-card" onclick="speak('La patate douce')">
+                    <div class="emoji">🍠</div>
+                    <h3>La patate douce</h3>
+                    <p class="font-semibold red">Sweet Potato</p>
+                </div>
+                <div class="center-card" onclick="speak('La courgette')">
+                    <div class="emoji">
+                        <img class="emoji-svg" src="icons/zucchini.svg" alt="zucchini">
+                    </div>
+                    <h3>La courgette</h3>
+                    <p class="font-semibold red">Zucchini (Courgette)</p>
+                </div>
+                <div class="center-card" onclick="speak('Les haricots verts')">
+                    <div class="emoji">
+                        <img class="emoji-svg" src="icons/long-beans.svg" alt="green beans">
+                    </div>
+                    <h3>Les haricots verts</h3>
+                    <p class="font-semibold red">Green Beans</p>
+                </div>
+                <div class="center-card" onclick="speak('La pomme de terre')">
+                    <div class="emoji">
+                        <img class="emoji-svg" src="icons/potato.svg" alt="potato">
+                    </div>
+                    <h3>La pomme de terre</h3>
+                    <p class="font-semibold red">Potato</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Grammar: C'est vs Ce sont -->
+        <section class="content-section">
+            <h2>✍️ Grammaire : C'est ou Ce sont ?</h2>
+
+            <div class="tip-box" style="margin-bottom: 2.5rem; border-left: 5px solid var(--accent-yellow); background: #fffcf0;">
+                <h3 onclick="speak('Qu’est-ce que c’est ?')" style="cursor: pointer; color: var(--text-main); margin-bottom: 0.5rem;">❓ The Question: Qu'est-ce que c'est ?</h3>
+                <p>This phrase means <strong>"What is it?"</strong> or <strong>"What are they?"</strong>. It stays the same whether you are asking about one thing or many!</p>
+            </div>
+
+            <h3 class="blue text-xl">To answer, we use <strong>C'est</strong> for one and <strong>Ce sont</strong> for many!</h3>
+            <div class="grid min-300" style="margin-top: 1rem;">
+                <div class="tip-box">
+                    <h3>☝️ Singular (C'est)</h3>
+                    <p class="text-lg">Use for one person or thing.</p>
+                    <div class="accent-box red bg-grey" onclick="speak('Qu’est-ce que c’est ? C’est une pomme rouge')">
+                        <em>"Qu'est-ce que c'est ?"</em><br>
+                        <strong>C'est</strong> une pomme rouge.<br>
+                        <small>It is a red apple.</small>
+                    </div>
+                    <div class="accent-box blue bg-grey" style="margin-top: 1rem;" onclick="speak('Qu’est-ce que c’est ? C’est une banane jaune')">
+                        <em>"Qu'est-ce que c'est ?"</em><br>
+                        <strong>C'est</strong> une banane jaune.<br>
+                        <small>It is a yellow banana.</small>
+                    </div>
+                </div>
+                <div class="tip-box">
+                    <h3>🙌 Plural (Ce sont)</h3>
+                    <p class="text-lg">Use for more than one person or thing.</p>
+                    <div class="accent-box red bg-grey" onclick="speak('Qu’est-ce que c’est ? Ce sont des raisins violets')">
+                        <em>"Qu'est-ce que c'est ?"</em><br>
+                        <strong>Ce sont</strong> des raisins violets.<br>
+                        <small>They are purple grapes.</small>
+                    </div>
+                    <div class="accent-box blue bg-grey" style="margin-top: 1rem;" onclick="speak('Qu’est-ce que c’est ? Ce sont des légumes verts')">
+                        <em>"Qu'est-ce que c'est ?"</em><br>
+                        <strong>Ce sont</strong> des légumes verts.<br>
+                        <small>They are green vegetables.</small>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Different Tastes Section -->
+        <section class="content-section">
+            <h2>😋 Les différents goûts (Different tastes)</h2>
+            <div class="grid min-200">
+                <div class="center-card" onclick="speak('La fraise est sucrée.')">
+                    <div class="emoji">🍓</div>
+                    <h3>La fraise est sucrée.</h3>
+                    <p class="font-semibold red">The strawberry is sweet.</p>
+                </div>
+                <div class="center-card" onclick="speak('Le citron est acide.')">
+                    <div class="emoji">🍋</div>
+                    <h3>Le citron est acide.</h3>
+                    <p class="font-semibold red">The lemon is sour.</p>
+                </div>
+                <div class="center-card" onclick="speak('Les olives sont salées.')">
+                    <div class="emoji">🫒</div>
+                    <h3>Les olives sont salées.</h3>
+                    <p class="font-semibold red">Olives are salty.</p>
+                </div>
+                <div class="center-card" onclick="speak('Le concombre amer est amer.')">
+                    <div class="emoji">🥒</div>
+                    <h3>Le concombre amer est amer.</h3>
+                    <p class="font-semibold red">Bitter gourd is bitter.</p>
+                </div>
+                <div class="center-card" onclick="speak('Le piment est épicé.')">
+                    <div class="emoji">🌶️</div>
+                    <h3>Le piment est épicé.</h3>
+                    <p class="font-semibold red">Chilli is spicy.</p>
+                </div>
+                <div class="center-card" onclick="speak('La pomme de terre est fade.')">
+                    <div class="emoji">
+                        <img class="emoji-svg" src="icons/potato.svg" alt="potato">
+                    </div>
+                    <h3>La pomme de terre est fade.</h3>
+                    <p class="font-semibold red">The potato is bland.</p>
+                </div>
+                <div class="center-card" onclick="speak('La pastèque est juteuse.')">
+                    <div class="emoji">🍉</div>
+                    <h3>La pastèque est juteuse.</h3>
+                    <p class="font-semibold red">Watermelon is juicy.</p>
+                </div>
+                <div class="center-card" onclick="speak('La carotte est croquante.')">
+                    <div class="emoji">🥕</div>
+                    <h3>La carotte est croquante.</h3>
+                    <p class="font-semibold red">Carrot is crunchy.</p>
+                </div>
+                <div class="center-card" onclick="speak('La mangue est délicieuse.')">
+                    <div class="emoji">🥭</div>
+                    <h3>La mangue est délicieuse.</h3>
+                    <p class="font-semibold red">Mango is delicious.</p>
+                </div>
+                <div class="center-card" onclick="speak('La mangue est mûre.')">
+                    <div class="emoji">🥭</div>
+                    <h3>La mangue est mûre.</h3>
+                    <p class="font-semibold red">The mango is ripe.</p>
+                </div>
+                <div class="center-card" onclick="speak('La banane n\'est pas mûre.')">
+                    <div class="emoji">🍌</div>
+                    <h3>La banane n'est pas mûre.</h3>
+                    <p class="font-semibold red">The banana is unripe.</p>
+                </div>
+            </div>
+        </section>
+<section class="content-section" style="text-align: center">
+    <h2>🎵 Chanson: J’aime les Légumes!</h2>
+    <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 2rem; margin: 1rem auto;flex-direction: column;">
+        <div
+            class="video-wrapper"
+            style="
+            position: relative;
+            width: 280px;
+            max-width: 280px;
+            padding-bottom: 280px;
+            height: 0;
+            overflow: hidden;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            margin: 0 auto;
+            ">
+            <iframe
+            src="https://www.youtube.com/embed/pvDWZDiS8J0"
+            referrerpolicy="strict-origin-when-cross-origin"
+            title="Song"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen
+            style="position: absolute; top: 0; left: 0; width: 100%; height: 100%"></iframe>
+        </div>
+        <p style="margin-top: 1rem; color: #555; font-style: italic">Enjoy this song about vegetables</p>
+    </div>
+</section>  
+<section class="content-section" style="text-align: center">
+    <h2>Conversation at the Market</h2>
+    <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 2rem; margin: 1rem auto;flex-direction: column;">
+        <div
+            class="video-wrapper"
+            style="
+            position: relative;
+            width: 280px;
+            max-width: 280px;
+            padding-bottom: 280px;
+            height: 0;
+            overflow: hidden;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            margin: 0 auto;
+            ">
+            <iframe
+            src="https://www.youtube.com/embed/3OK3A67iwkA"
+            referrerpolicy="strict-origin-when-cross-origin"
+            title="Song"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen
+            style="position: absolute; top: 0; left: 0; width: 100%; height: 100%"></iframe>
+        </div>
+        <p style="margin-top: 1rem; color: #555; font-style: italic">Learn the names of fruits and vegetables </p>
+    </div>
+</section>  
+
+        <!-- Role Play Section -->
+        <!-- &#32; represents a space -->
+        <section class="content-section">
+            <div class="tip-box" style="border-left: 5px solid var(--primary-red); background: #fff5f5;">
+                <h2 style="color: var(--primary-red); text-align: center; margin-bottom: 1.5rem; cursor: pointer;"
+                    onclick="speak('Jeu de Rôle : Au marché !')">🎭 Jeu de Rôle : Au marché !</h2>
+                <p style="text-align: center; margin-bottom: 1.5rem; color: var(--text-muted);">
+                    Max is the vendor and Lina is the customer at a French market. Click each line to hear it!
+                </p>
+                <div style="text-align: center; margin-bottom: 1.5rem; font-size: 2.5rem;">🍎🥕🍇</div>
+                <div style="display: flex; flex-direction: column; gap: 1rem; max-width: 700px; margin: 0 auto;">
+                    <div style="cursor: pointer;" onclick="speak('Bonjour ! Bienvenue au marché !', 'male')">
+                        <strong style="color: var(--primary-blue);">Max:</strong> Bonjour ! Bienvenue au marché !
+                        &#32;<small class="mu-it">Hello! Welcome to the market!</small>
+                    </div>
+                    <div style="cursor: pointer;" onclick="speak('Bonjour ! Qu’est-ce que c’est ?', 'female')">
+                        <strong style="color: var(--primary-red);">Lina:</strong> Bonjour ! Qu'est-ce que c'est ?
+                        &#32;<small class="mu-it">Hello! What is it?</small>
+                    </div>
+                    <div style="cursor: pointer;" onclick="speak('C’est une pomme rouge.', 'male')">
+                        <strong style="color: var(--primary-blue);">Max:</strong> C'est une pomme rouge.
+                        &#32;<small class="mu-it">It is a red apple.</small>
+                    </div>
+                    <div style="cursor: pointer;" onclick="speak('Et ça, qu’est-ce que c’est ?', 'female')">
+                        <strong style="color: var(--primary-red);">Lina:</strong> Et ça, qu'est-ce que c'est ?
+                        &#32;<small class="mu-it">And that, what is it?</small>
+                    </div>
+                    <div style="cursor: pointer;" onclick="speak('Ce sont des raisins violets.', 'male')">
+                        <strong style="color: var(--primary-blue);">Max:</strong> Ce sont des raisins violets.
+                        &#32;<small class="mu-it">They are purple grapes.</small>
+                    </div>
+                    <div style="cursor: pointer;" onclick="speak('Miam-miam ! C’est délicieux !', 'female')">
+                        <strong style="color: var(--primary-red);">Lina:</strong> Miam-miam ! C'est délicieux !
+                        &#32;<small class="mu-it">Yum-yum! It's delicious!</small>
+                    </div>
+                    <div style="cursor: pointer;" onclick="speak('Oui ! Ce sont des fruits frais !', 'male')">
+                        <strong style="color: var(--primary-blue);">Max:</strong> Oui ! Ce sont des fruits frais !
+                        &#32;<small class="mu-it">Yes! They are fresh fruits!</small>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Activity -->
+        <section class="game-section">
+            <div class="game-header">
+                <h2>🎮 Activity: Miam-Miam Matcher!</h2>
+                <p>Match the French food name to the correct emoji!</p>
+            </div>
+            <div class="game-container" id="food-game">
+                <div class="game-column" id="food-names">
+                    <!-- Names generated here -->
+                </div>
+                <div class="game-column" id="food-icons">
+                    <!-- Icons generated here -->
+                </div>
+            </div>
+            <div id="submit-container" style="display: none; text-align: center; margin-top: 2rem;">
+                <button class="btn-reset" style="background: var(--accent-green);" onclick="location.reload()">Play Again 🔄</button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Lesson 6 complete! Miam-miam, c'est délicieux ! 🍎🌈🍕</p>
+    </footer>
+
+    <script>
+        // @ts-nocheck
+        const foodPairs = [
+            { fr: "La pomme", icon: "🍎" },
+            { fr: "La banane", icon: "🍌" },
+            { fr: "La carotte", icon: "🥕" },
+            { fr: "Le raisin", icon: "🍇" },
+            { fr: "La tomate", icon: "🍅" },
+            { fr: "La fraise", icon: "🍓" }
+        ];
+
+        let selName = null;
+        let selIcon = null;
+        let foodScore = 0;
+
+        function initFoodGame() {
+            const nameCol = document.getElementById('food-names');
+            const iconCol = document.getElementById('food-icons');
+            
+            const names = [...foodPairs].sort(() => Math.random() - 0.5);
+            const icons = [...foodPairs].sort(() => Math.random() - 0.5);
+
+            names.forEach(pair => {
+                const div1 = document.createElement('div');
+                const div2 = document.createElement('span');
+                div1.className = 'match-item';
+                div1.style.fontSize = '2rem';
+                div1.style.textAlign = 'unset'
+                div1.style.display = 'inline-flex'
+                div1.style.alignItems= 'center';
+                div1.style.justifyContent= 'center';
+                
+                div1.textContent = '\u200B';
+ 
+                div2.textContent = pair.fr;
+                div2.style.fontSize = '1rem';
+               
+                div1.onclick = () => {
+                    if(div1.classList.contains('matched')) return;
+                    if(selName) selName.classList.remove('selected');
+                    selName = div1;
+                    div1.classList.add('selected');
+                    speak(pair.fr);
+                    checkMatch();
+                };
+                div1.appendChild(div2)
+                nameCol.appendChild(div1);
+            });
+
+            icons.forEach(pair => {
+                const div = document.createElement('div');
+                div.className = 'match-item';
+                div.textContent = pair.icon;
+                div.style.fontSize = '2rem';
+                div.onclick = () => {
+                    if(div.classList.contains('matched')) return;
+                    if(selIcon) selIcon.classList.remove('selected');
+                    selIcon = div;
+                    div.classList.add('selected');
+                    checkMatch();
+                };
+                iconCol.appendChild(div);
+            });
+        }
+
+        function checkMatch() {
+            if (selName && selIcon) {
+                const match = foodPairs.find(p => p.fr === selName.querySelector('span').textContent && p.icon === selIcon.textContent);
+                if (match) {
+                    selName.classList.add('matched');
+                    selIcon.classList.add('matched');
+                    selName.classList.remove('selected');
+                    selIcon.classList.remove('selected');
+                    selName = null; selIcon = null;
+                    foodScore++;
+                    if(foodScore === foodPairs.length) {
+                        document.getElementById('submit-container').style.display = 'block';
+                        speak("Excellent ! Miam-miam !");
+                    }
+                } else {
+                    const n = selName; const i = selIcon;
+                    n.classList.add('incorrect'); i.classList.add('incorrect');
+                    selName = null; selIcon = null;
+                    setTimeout(() => {
+                        n.classList.remove('selected', 'incorrect');
+                        i.classList.remove('selected', 'incorrect');
+                    }, 500);
+                }
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            initFoodGame();
+        });
+    </script>
+</Layout>

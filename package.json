@@ -1,19 +1,17 @@
 {
+  "name": "french",
   "type": "module",
-  "scripts": {
-    "dev": "gulp dev",
-    "build": "gulp build",
-    "lesson": "node scripts/lesson.js"
+  "version": "0.0.1",
+  "engines": {
+    "node": ">=22.23.4"
   },
-  "devDependencies": {
-    "browser-sync": "^3.0.4",
-    "del": "^8.0.1",
-    "gulp": "^5.0.1",
-    "gulp-cli": "^3.1.0",
-    "gulp-file-include": "^2.3.0",
-    "gulp-rename": "^2.1.0",
-    "node-gtts": "^2.0.2",
-    "reload": "^3.4.3",
-    "through2": "^5.0.11"
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro"
+  },
+  "dependencies": {
+    "astro": "^7.5.2"
   }
 }
