@@ -20,11 +20,11 @@ def get_text_hash(text: str) -> str:
     return hashlib.md5(text.encode("utf-8")).hexdigest()
 
 
-# Track all hashes that are actually found in the HTML files
+# Track all hashes that are actually found in the astro files
 active_hashes = set()
 
-# --- STEP 1: Scan HTML files and generate missing audio ---
-for file_path in src_folder.glob("*.html"):
+# --- STEP 1: Scan astro files and generate missing audio ---
+for file_path in src_folder.glob("*.astro"):
     print(f"Scanning: {file_path.name}")
 
     try:
